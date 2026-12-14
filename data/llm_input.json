@@ -1,0 +1,102 @@
+[
+    {
+        "id":1,
+        "premise":"A surgeon bought some roses.",
+        "hypothesis":"A doctor bought some tulips."
+    },
+    {
+        "id":2,
+        "premise":"A student purchased a poodle.",
+        "hypothesis":"An athlete purchased a dog."
+    },
+    {
+        "id":4,
+        "premise":"At least three men devoured a plate of salmon.",
+        "hypothesis":"At least three people ate a plate of tuna."
+    },
+    {
+        "id":5,
+        "premise":"At least three students purchased a violin.",
+        "hypothesis":"At least three athletes acquired an instrument."
+    },
+    {
+        "id":7,
+        "premise":"A surgeon purchased a violin and a rose.",
+        "hypothesis":"A doctor acquired an instrument and a tulip."
+    },
+    {
+        "id":8,
+        "premise":"Some researchers photographed a poodle, a sparrow and an oak.",
+        "hypothesis":"Some professors photographed a dog, a bird and a tree."
+    },
+    {
+        "id":10,
+        "premise":"A boy bought a poodle, a cobra and a lion.",
+        "hypothesis":"A child acquired a dog, a snake and a cheetah."
+    },
+    {
+        "id":11,
+        "premise":"Several violinists sprinted in the field while some surgeons strolled in the forest.",
+        "hypothesis":"Several musicians ran in the field while some doctors walked in the park."
+    },
+    {
+        "id":13,
+        "premise":"More than three chestnut-brown poodles stalked more than one light grey Siamese cat in a forest.",
+        "hypothesis":"More than three brown dogs followed more than one dark grey cat in a wooded area."
+    },
+    {
+        "id":14,
+        "premise":"Some students purchased a navy-blue jacket, a laptop and a guitar.",
+        "hypothesis":"Some athletes acquired a blue garment, a computer and an instrument."
+    },
+    {
+        "id":16,
+        "premise":"A violinist donated a bicycle, a crimson scarf, a novel and a microwave.",
+        "hypothesis":"A musician gave a vehicle, a red accessory, a book and a stove."
+    },
+    {
+        "id":17,
+        "premise":"Some journalists photographed a turquoise tulip, a golden retriever, an eagle, a motorcycle and a cottage.",
+        "hypothesis":"Some tourists photographed a blue flower, a dog, a bird, a vehicle and a house."
+    },
+    {
+        "id":19,
+        "premise":"Several electricians repaired a microwave and a refrigerator while at least three children played with a scarlet toy train and a wooden toy horse.",
+        "hypothesis":"Several tradespeople serviced an appliance and a freezer while at least three people played with a red toy vehicle and a wooden animal figure."
+    },
+    {
+        "id":20,
+        "premise":"Several electricians repaired a microwave and a mini fridge while at least three children played with a scarlet toy train and a wooden toy horse.",
+        "hypothesis":"Several tradespeople serviced a combination oven and a fridge while at least three people played with a red toy vehicle and a wooden animal figure."
+    },
+    {
+        "id":22,
+        "premise":"Some nurses donated woollen sweaters, leather boots and blankets while several boys sipped lemonade and devoured slices of cheddar.",
+        "hypothesis":"Some healthcare workers gave woollen garments, leather footwear and blankets while several children drank beverages and ate slices of mozzarella."
+    },
+    {
+        "id":23,
+        "premise":"Some nurses donated woollen sweaters, leather boots and blankets while several boys sipped lemonade and devoured a steak.",
+        "hypothesis":"Some healthcare workers gave woollen garments, leather footwear and blankets while several children drank beverages and ate grilled meat."
+    },
+    {
+        "id":25,
+        "premise":"More than three black Dobermans ran in a dog park at 7 p.m. while several silver Maltese cats chased a newborn mouse in a garden.",
+        "hypothesis":"More than three dark dogs moved in a park in the evening while several grey cats chased a young rat in an outdoor area."
+    },
+    {
+        "id":26,
+        "premise":"More than three black Dobermans ran in a dog park at 7 p.m. while several silver Maltese cats chased a newborn mouse in a garden.",
+        "hypothesis":"More than three dark dogs moved in a park in the evening while several grey cats chased a young pet in an outdoor area."
+    },
+    {
+        "id":29,
+        "premise":"More than three black Dobermans ran in a dog park beside an oak at 7 p.m. while several silver Maltese cats chased a newborn mouse in a garden.",
+        "hypothesis":"More than three dark dogs moved in a park beside a tree in the evening while several grey cats chased a young rat in an outdoor area."
+    },
+    {
+        "id":30,
+        "premise":"More than three black Dobermans ran in a dog park beside an oak at 7 p.m. while several silver Maltese cats chased a newborn mouse in a garden.",
+        "hypothesis":"More than three dark dogs moved in a park beside a tree in the evening while several grey cats chased a young pet in an outdoor area."
+    }
+]

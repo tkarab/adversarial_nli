@@ -1,0 +1,3 @@
+Model,co_hyponymy Accuracy (%),co_hyponymy Entailment Error (%),overlap Accuracy (%),overlap Entailment Error (%)
+roberta,0.0,80.0,10.0,80.0
+deberta,10.0,50.0,40.0,60.0
