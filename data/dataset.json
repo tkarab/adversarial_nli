@@ -15,7 +15,8 @@
             "tulips"
         ],
         "neutral_relation_type":"co_hyponymy",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":2,
@@ -33,7 +34,8 @@
             "athlete"
         ],
         "neutral_relation_type":"overlap",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":4,
@@ -55,7 +57,8 @@
             "tuna"
         ],
         "neutral_relation_type":"co_hyponymy",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":5,
@@ -77,7 +80,8 @@
             "athletes"
         ],
         "neutral_relation_type":"overlap",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":7,
@@ -103,7 +107,8 @@
             "tulip"
         ],
         "neutral_relation_type":"co_hyponymy",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":8,
@@ -129,7 +134,8 @@
             "professors"
         ],
         "neutral_relation_type":"overlap",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":10,
@@ -159,7 +165,8 @@
             "cheetah"
         ],
         "neutral_relation_type":"co_hyponymy",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":11,
@@ -189,7 +196,8 @@
             "park"
         ],
         "neutral_relation_type":"overlap",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":13,
@@ -223,7 +231,8 @@
             "dark grey"
         ],
         "neutral_relation_type":"co_hyponymy",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":14,
@@ -257,7 +266,8 @@
             "athletes"
         ],
         "neutral_relation_type":"overlap",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":16,
@@ -295,7 +305,8 @@
             "stove"
         ],
         "neutral_relation_type":"co_hyponymy",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":17,
@@ -333,7 +344,8 @@
             "tourists"
         ],
         "neutral_relation_type":"overlap",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":19,
@@ -375,7 +387,8 @@
             "freezer"
         ],
         "neutral_relation_type":"co_hyponymy",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":20,
@@ -417,7 +430,8 @@
             "combination oven"
         ],
         "neutral_relation_type":"overlap",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":22,
@@ -463,7 +477,8 @@
             "mozzarella"
         ],
         "neutral_relation_type":"co_hyponymy",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":23,
@@ -509,7 +524,8 @@
             "grilled meat"
         ],
         "neutral_relation_type":"overlap",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":25,
@@ -559,7 +575,8 @@
             "rat"
         ],
         "neutral_relation_type":"co_hyponymy",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":26,
@@ -609,7 +626,8 @@
             "pet"
         ],
         "neutral_relation_type":"overlap",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":29,
@@ -663,7 +681,8 @@
             "rat"
         ],
         "neutral_relation_type":"co_hyponymy",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     },
     {
         "id":30,
@@ -717,6 +736,7 @@
             "pet"
         ],
         "neutral_relation_type":"overlap",
-        "gold_label":"neutral"
+        "gold_label":"neutral",
+        "gold_binary":"non-entailment"
     }
 ]
