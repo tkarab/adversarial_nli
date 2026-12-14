@@ -1,15 +1,15 @@
 [
     {
         "id":1,
-        "prediction":"contradiction"
+        "prediction":"non-entailment"
     },
     {
         "id":2,
-        "prediction":"neutral"
+        "prediction":"non-entailment"
     },
     {
         "id":4,
-        "prediction":"contradiction"
+        "prediction":"non-entailment"
     },
     {
         "id":5,
@@ -45,7 +45,7 @@
     },
     {
         "id":17,
-        "prediction":"contradiction"
+        "prediction":"non-entailment"
     },
     {
         "id":19,

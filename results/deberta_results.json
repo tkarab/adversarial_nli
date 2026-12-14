@@ -1,23 +1,23 @@
 [
     {
         "id":1,
-        "prediction":"contradiction"
+        "prediction":"non-entailment"
     },
     {
         "id":2,
-        "prediction":"neutral"
+        "prediction":"non-entailment"
     },
     {
         "id":4,
-        "prediction":"neutral"
+        "prediction":"non-entailment"
     },
     {
         "id":5,
-        "prediction":"neutral"
+        "prediction":"non-entailment"
     },
     {
         "id":7,
-        "prediction":"contradiction"
+        "prediction":"non-entailment"
     },
     {
         "id":8,
@@ -33,11 +33,11 @@
     },
     {
         "id":13,
-        "prediction":"contradiction"
+        "prediction":"non-entailment"
     },
     {
         "id":14,
-        "prediction":"neutral"
+        "prediction":"non-entailment"
     },
     {
         "id":16,
@@ -45,7 +45,7 @@
     },
     {
         "id":17,
-        "prediction":"neutral"
+        "prediction":"non-entailment"
     },
     {
         "id":19,
@@ -57,7 +57,7 @@
     },
     {
         "id":22,
-        "prediction":"contradiction"
+        "prediction":"non-entailment"
     },
     {
         "id":23,
