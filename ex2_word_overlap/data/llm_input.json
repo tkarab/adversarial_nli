@@ -1,0 +1,152 @@
+[
+    {
+        "id":1,
+        "premise":"Mark cooked pasta yesterday.",
+        "hypothesis":"Mark called Anna yesterday."
+    },
+    {
+        "id":2,
+        "premise":"Sarah painted the fence today.",
+        "hypothesis":"Sarah watched a movie today."
+    },
+    {
+        "id":3,
+        "premise":"Kids played football outside.",
+        "hypothesis":"Kids ate lunch outside."
+    },
+    {
+        "id":4,
+        "premise":"Peter fixed his bike yesterday.",
+        "hypothesis":"Peter met his teacher yesterday."
+    },
+    {
+        "id":5,
+        "premise":"Emma wrote a letter tonight.",
+        "hypothesis":"Emma sang a song tonight."
+    },
+    {
+        "id":6,
+        "premise":"My sister bought a dress in Paris.",
+        "hypothesis":"My sister lost her phone in Paris."
+    },
+    {
+        "id":7,
+        "premise":"The children drew pictures at school.",
+        "hypothesis":"The children sang songs at school."
+    },
+    {
+        "id":8,
+        "premise":"Our neighbour planted roses last spring.",
+        "hypothesis":"Our neighbour sold his car last spring."
+    },
+    {
+        "id":9,
+        "premise":"The students read a novel during class.",
+        "hypothesis":"The students watched a documentary during class."
+    },
+    {
+        "id":10,
+        "premise":"A tourist photographed the cathedral this morning.",
+        "hypothesis":"A tourist visited the museum this morning."
+    },
+    {
+        "id":11,
+        "premise":"The tall man ordered coffee in the corner cafe.",
+        "hypothesis":"The tall man met a friend near the corner cafe."
+    },
+    {
+        "id":12,
+        "premise":"A little girl fed the ducks by the old bridge.",
+        "hypothesis":"A little girl lost her shoe under the old bridge."
+    },
+    {
+        "id":13,
+        "premise":"The new teacher praised the students after the exam.",
+        "hypothesis":"The new teacher called the principal after the exam."
+    },
+    {
+        "id":14,
+        "premise":"Two young boys built a sandcastle on the sunny beach.",
+        "hypothesis":"Two young boys found a seashell near the sunny beach."
+    },
+    {
+        "id":15,
+        "premise":"My older brother cooked pasta for the whole family.",
+        "hypothesis":"My older brother bought presents with the whole family."
+    },
+    {
+        "id":16,
+        "premise":"The old fisherman slowly repaired his net before the big storm.",
+        "hypothesis":"The old fisherman slowly painted his boat before the big storm."
+    },
+    {
+        "id":17,
+        "premise":"A young woman quietly read a newspaper on the crowded train.",
+        "hypothesis":"A young woman quietly ate a sandwich on the crowded train."
+    },
+    {
+        "id":18,
+        "premise":"The three tired hikers saw a deer near the small lake.",
+        "hypothesis":"The three tired hikers set up camp near the small lake."
+    },
+    {
+        "id":19,
+        "premise":"Every morning the baker opens the shop at exactly seven o'clock.",
+        "hypothesis":"Every morning the baker cleans the ovens at exactly seven o'clock."
+    },
+    {
+        "id":20,
+        "premise":"The little boy happily hugged his dog in the living room.",
+        "hypothesis":"The little boy happily watched cartoons in the living room."
+    },
+    {
+        "id":21,
+        "premise":"An elderly couple from Utrecht walked to the church on every Sunday morning.",
+        "hypothesis":"An elderly couple from Utrecht drove to the market on every Sunday morning."
+    },
+    {
+        "id":22,
+        "premise":"The young chef in white carefully chopped the onions for the busy dinner service.",
+        "hypothesis":"The young chef in white quickly tasted the soup for the busy dinner service."
+    },
+    {
+        "id":23,
+        "premise":"During the summer holiday in Spain, my younger cousin Maria learned to surf with her friends from school.",
+        "hypothesis":"During the summer holiday in Spain, my younger cousin Maria went hiking with her friends from school."
+    },
+    {
+        "id":24,
+        "premise":"Every Saturday morning at the farmers market, the friendly woman with the red hat sells homemade jam to the tourists.",
+        "hypothesis":"Every Saturday morning at the farmers market, the friendly woman with the red hat gives free samples to the tourists."
+    },
+    {
+        "id":25,
+        "premise":"Yesterday afternoon in the small library downtown, a quiet student with headphones wrote an essay about climate change for her class.",
+        "hypothesis":"Yesterday afternoon in the small library downtown, a quiet student with headphones read a book about climate change for her class."
+    },
+    {
+        "id":26,
+        "premise":"Late last night in the busy hospital, the young nurse on the night shift calmed a crying child in the waiting room.",
+        "hypothesis":"Late last night in the busy hospital, the young nurse on the night shift found a lost wallet in the waiting room."
+    },
+    {
+        "id":27,
+        "premise":"On a cold winter evening, the old man in the brown coat fed the pigeons near the fountain in the city park.",
+        "hypothesis":"On a cold winter evening, the old man in the brown coat read a newspaper near the fountain in the city park."
+    },
+    {
+        "id":28,
+        "premise":"At the end of the long meeting, the manager of the sales team thanked everyone for their hard work this year.",
+        "hypothesis":"At the end of the long meeting, the manager of the sales team promised everyone a bonus for their hard work this year."
+    },
+    {
+        "id":29,
+        "premise":"After finishing the exam at the university, the three exhausted students from Utrecht celebrated with pizza at their favourite restaurant near the canal.",
+        "hypothesis":"After finishing the exam at the university, the three exhausted students from Utrecht met their professor at their favourite restaurant near the canal."
+    },
+    {
+        "id":30,
+        "premise":"In the middle of the crowded train station, a tall man in a grey suit was talking on his phone while waiting for the delayed train.",
+        "hypothesis":"In the middle of the crowded train station, a tall man in a grey suit was holding a coffee while waiting for the delayed train."
+    }
+]

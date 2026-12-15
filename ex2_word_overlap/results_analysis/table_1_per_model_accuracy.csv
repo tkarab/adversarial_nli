@@ -1,0 +1,5 @@
+Model,Accuracy (%),Entailment,Neutral,Contradiction,Total predictions
+roberta,30.0,0,9,21,30
+deberta,70.0,0,21,9,30
+gpt5nano,96.67,0,29,1,30
+gpt6luna,100.0,0,30,0,30
