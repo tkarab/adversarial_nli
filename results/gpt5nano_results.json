@@ -1,22 +1,82 @@
 [
-  {"id": 1, "prediction": "non-entailment"},
-  {"id": 2, "prediction": "non-entailment"},
-  {"id": 4, "prediction": "non-entailment"},
-  {"id": 5, "prediction": "non-entailment"},
-  {"id": 7, "prediction": "non-entailment"},
-  {"id": 8, "prediction": "non-entailment"},
-  {"id": 10, "prediction": "non-entailment"},
-  {"id": 11, "prediction": "non-entailment"},
-  {"id": 13, "prediction": "non-entailment"},
-  {"id": 14, "prediction": "non-entailment"},
-  {"id": 16, "prediction": "non-entailment"},
-  {"id": 17, "prediction": "entailment"},
-  {"id": 19, "prediction": "entailment"},
-  {"id": 20, "prediction": "non-entailment"},
-  {"id": 22, "prediction": "non-entailment"},
-  {"id": 23, "prediction": "entailment"},
-  {"id": 25, "prediction": "non-entailment"},
-  {"id": 26, "prediction": "non-entailment"},
-  {"id": 29, "prediction": "non-entailment"},
-  {"id": 30, "prediction": "non-entailment"}
+    {
+        "id": 1,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 2,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 4,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 5,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 7,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 8,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 10,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 11,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 13,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 14,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 16,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 17,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 19,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 20,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 22,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 23,
+        "prediction": "entailment"
+    },
+    {
+        "id": 25,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 26,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 29,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 30,
+        "prediction": "non-entailment"
+    }
 ]
