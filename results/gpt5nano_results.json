@@ -49,7 +49,7 @@
     },
     {
         "id": 19,
-        "prediction": "non-entailment"
+        "prediction": "entailment"
     },
     {
         "id": 20,
@@ -61,7 +61,7 @@
     },
     {
         "id": 23,
-        "prediction": "entailment"
+        "prediction": "non-entailment"
     },
     {
         "id": 25,
@@ -69,7 +69,7 @@
     },
     {
         "id": 26,
-        "prediction": "non-entailment"
+        "prediction": "entailment"
     },
     {
         "id": 29,
