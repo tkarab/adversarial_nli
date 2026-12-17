@@ -1,0 +1,152 @@
+[
+    {
+        "id": 1,
+        "premise": "A lark flew and a dog barked.",
+        "hypothesis": "A bird moved."
+    },
+    {
+        "id": 2,
+        "premise": "A musician called a friend, and a violinist performed on stage.",
+        "hypothesis": "A musician performed."
+    },
+    {
+        "id": 3,
+        "premise": "A poodle chased a squirrel and a chef sliced an onion.",
+        "hypothesis": "A dog chased an animal."
+    },
+    {
+        "id": 4,
+        "premise": "A bird caught a worm, and a fox caught a rabbit.",
+        "hypothesis": "A mammal caught an animal."
+    },
+    {
+        "id": 5,
+        "premise": "A gardener planted a tulip and a cyclist rang a bell.",
+        "hypothesis": "A person planted a flower."
+    },
+    {
+        "id": 6,
+        "premise": "An animal carried a stick, and a carpenter carried a hammer.",
+        "hypothesis": "A person carried a tool."
+    },
+    {
+        "id": 7,
+        "premise": "A sparrow perched on a fence, and a baker kneaded dough.",
+        "hypothesis": "A bird perched on a structure."
+    },
+    {
+        "id": 8,
+        "premise": "A person carried a sandwich, and a plumber carried a wrench.",
+        "hypothesis": "A person carried a tool."
+    },
+    {
+        "id": 9,
+        "premise": "A sculptor carved a statue, and a swimmer inspected a locker.",
+        "hypothesis": "An artist carved a sculpture."
+    },
+    {
+        "id": 10,
+        "premise": "A vehicle transported furniture, and a bus transported students.",
+        "hypothesis": "A vehicle transported people."
+    },
+    {
+        "id": 11,
+        "premise": "A cobbler repaired a pair of boots, and a gardener watered some roses.",
+        "hypothesis": "A person repaired footwear."
+    },
+    {
+        "id": 12,
+        "premise": "A guard followed a visitor, and a visitor followed a hotel employee.",
+        "hypothesis": "A visitor followed an employee."
+    },
+    {
+        "id": 13,
+        "premise": "A falcon pursued a pigeon, and a fox pursued a bird.",
+        "hypothesis": "A bird pursued an animal."
+    },
+    {
+        "id": 14,
+        "premise": "A jay remained motionless, and a robin hopped.",
+        "hypothesis": "A bird moved."
+    },
+    {
+        "id": 15,
+        "premise": "A pianist played a sonata, and a musician sat in silence.",
+        "hypothesis": "A musician performed a piece."
+    },
+    {
+        "id": 16,
+        "premise": "A truck did not budge, and a motorcycle sped away.",
+        "hypothesis": "A vehicle moved."
+    },
+    {
+        "id": 17,
+        "premise": "A surgeon examined a toddler, and a doctor did not examine an adult.",
+        "hypothesis": "A doctor examined a child."
+    },
+    {
+        "id": 18,
+        "premise": "A person did not slice a pear, and a baker chopped an apple.",
+        "hypothesis": "A person cut a fruit."
+    },
+    {
+        "id": 19,
+        "premise": "A firefighter rescued a kitten, and a paramedic did not save a puppy.",
+        "hypothesis": "A person rescued an animal."
+    },
+    {
+        "id": 20,
+        "premise": "A trumpet did not make a noise, and a violin sounded a note.",
+        "hypothesis": "An instrument emitted a sound."
+    },
+    {
+        "id": 21,
+        "premise": "A seal swallowed a herring, and a dolphin did not eat a sardine.",
+        "hypothesis": "A mammal ate a fish."
+    },
+    {
+        "id": 22,
+        "premise": "A worker did not repair a bicycle, and a mechanic repaired a van.",
+        "hypothesis": "A worker repaired a vehicle."
+    },
+    {
+        "id": 23,
+        "premise": "A dolphin leapt out of the water, and a whale did not breach.",
+        "hypothesis": "A mammal jumped."
+    },
+    {
+        "id": 24,
+        "premise": "A puppy did not doze, and a kitten napped.",
+        "hypothesis": "An animal slept."
+    },
+    {
+        "id": 25,
+        "premise": "A chef baked a baguette, and a cook did not bake a cake.",
+        "hypothesis": "A cook baked bread."
+    },
+    {
+        "id": 26,
+        "premise": "A custodian did not unseal a carton, and a nurse opened a box.",
+        "hypothesis": "A person opened a container."
+    },
+    {
+        "id": 27,
+        "premise": "A robin built a nest, and a bird did not assemble a shelter.",
+        "hypothesis": "A bird constructed a structure."
+    },
+    {
+        "id": 28,
+        "premise": "A cyclist did not drink any water, and a marathoner sipped some juice.",
+        "hypothesis": "An athlete consumed a beverage."
+    },
+    {
+        "id": 29,
+        "premise": "A beekeeper collected honey, and a person did not collect any eggs.",
+        "hypothesis": "A person collected food."
+    },
+    {
+        "id": 30,
+        "premise": "A florist did not purchase a vase, and a potter bought a bowl.",
+        "hypothesis": "A person acquired a container."
+    }
+]
