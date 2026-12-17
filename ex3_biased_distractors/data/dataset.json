@@ -1,0 +1,604 @@
+[
+    {
+        "id":1,
+        "premise":"A lark flew and a dog barked.",
+        "hypothesis":"A bird moved.",
+        "distractors":[
+            "A dog barked."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "bird",
+            "move"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":2,
+        "premise":"A musician called a friend, and a violinist performed on stage.",
+        "hypothesis":"A musician performed.",
+        "distractors":[
+            "A musician called a friend."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+            "musician"
+        ],
+        "hypothesis_content_words":[
+            "musician",
+            "perform"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":3,
+        "premise":"A poodle chased a squirrel and a chef sliced an onion.",
+        "hypothesis":"A dog chased an animal.",
+        "distractors":[
+            "A chef sliced an onion."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "dog",
+            "chase",
+            "animal"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":4,
+        "premise":"A bird caught a worm, and a fox caught a rabbit.",
+        "hypothesis":"A mammal caught an animal.",
+        "distractors":[
+            "A bird caught a worm."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+            "catch"
+        ],
+        "hypothesis_content_words":[
+            "mammal",
+            "catch",
+            "animal"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":5,
+        "premise":"A gardener planted a tulip and a cyclist rang a bell.",
+        "hypothesis":"A person planted a flower.",
+        "distractors":[
+            "A cyclist rang a bell."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "person",
+            "plant",
+            "flower"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":6,
+        "premise":"An animal carried a stick, and a carpenter carried a hammer.",
+        "hypothesis":"A person carried a tool.",
+        "distractors":[
+            "An animal carried a stick."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+            "carry"
+        ],
+        "hypothesis_content_words":[
+            "person",
+            "carry",
+            "tool"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":7,
+        "premise":"A sparrow perched on a fence, and a baker kneaded dough.",
+        "hypothesis":"A bird perched on a structure.",
+        "distractors":[
+            "A baker kneaded dough."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "bird",
+            "perch",
+            "structure"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":8,
+        "premise":"A person carried a sandwich, and a plumber carried a wrench.",
+        "hypothesis":"A person carried a tool.",
+        "distractors":[
+            "A person carried a sandwich."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+            "person",
+            "carry"
+        ],
+        "hypothesis_content_words":[
+            "person",
+            "carry",
+            "tool"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":9,
+        "premise":"A sculptor carved a statue, and a swimmer inspected a locker.",
+        "hypothesis":"An artist carved a sculpture.",
+        "distractors":[
+            "A swimmer inspected a locker."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "artist",
+            "carve",
+            "sculpture"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":10,
+        "premise":"A vehicle transported furniture, and a bus transported students.",
+        "hypothesis":"A vehicle transported people.",
+        "distractors":[
+            "A vehicle transported furniture."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+            "vehicle",
+            "transport"
+        ],
+        "hypothesis_content_words":[
+            "vehicle",
+            "transport",
+            "person"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":11,
+        "premise":"A cobbler repaired a pair of boots, and a gardener watered some roses.",
+        "hypothesis":"A person repaired footwear.",
+        "distractors":[
+            "A gardener watered some roses."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "person",
+            "repair",
+            "footwear"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":12,
+        "premise":"A guard followed a visitor, and a visitor followed a hotel employee.",
+        "hypothesis":"A visitor followed an employee.",
+        "distractors":[
+            "A guard followed a visitor."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+            "visitor",
+            "follow"
+        ],
+        "hypothesis_content_words":[
+            "visitor",
+            "follow",
+            "employee"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":13,
+        "premise":"A falcon pursued a pigeon, and a fox pursued a bird.",
+        "hypothesis":"A bird pursued an animal.",
+        "distractors":[
+            "A fox pursued a bird."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+            "bird",
+            "pursue"
+        ],
+        "hypothesis_content_words":[
+            "bird",
+            "pursue",
+            "animal"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":14,
+        "premise":"A jay remained motionless, and a robin hopped.",
+        "hypothesis":"A bird moved.",
+        "distractors":[
+            "A jay remained motionless."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "bird",
+            "move"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":15,
+        "premise":"A pianist played a sonata, and a musician sat in silence.",
+        "hypothesis":"A musician performed a piece.",
+        "distractors":[
+            "A musician sat in silence."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":false,
+        "distractor_overlapping_words":[
+            "musician"
+        ],
+        "hypothesis_content_words":[
+            "musician",
+            "perform",
+            "piece"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":16,
+        "premise":"A truck did not budge, and a motorcycle sped away.",
+        "hypothesis":"A vehicle moved.",
+        "distractors":[
+            "A truck did not budge."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "vehicle",
+            "move"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":17,
+        "premise":"A surgeon examined a toddler, and a doctor did not examine an adult.",
+        "hypothesis":"A doctor examined a child.",
+        "distractors":[
+            "A doctor did not examine an adult."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+            "doctor",
+            "examine"
+        ],
+        "hypothesis_content_words":[
+            "doctor",
+            "examine",
+            "child"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":18,
+        "premise":"A person did not slice a pear, and a baker chopped an apple.",
+        "hypothesis":"A person cut a fruit.",
+        "distractors":[
+            "A person did not slice a pear."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+            "person"
+        ],
+        "hypothesis_content_words":[
+            "person",
+            "cut",
+            "fruit"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":19,
+        "premise":"A firefighter rescued a kitten, and a paramedic did not save a puppy.",
+        "hypothesis":"A person rescued an animal.",
+        "distractors":[
+            "A paramedic did not save a puppy."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "person",
+            "rescue",
+            "animal"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":20,
+        "premise":"A trumpet did not make a noise, and a violin sounded a note.",
+        "hypothesis":"An instrument emitted a sound.",
+        "distractors":[
+            "A trumpet did not make a noise."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "instrument",
+            "emit",
+            "sound"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":21,
+        "premise":"A seal swallowed a herring, and a dolphin did not eat a sardine.",
+        "hypothesis":"A mammal ate a fish.",
+        "distractors":[
+            "A dolphin did not eat a sardine."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+            "eat"
+        ],
+        "hypothesis_content_words":[
+            "mammal",
+            "eat",
+            "fish"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":22,
+        "premise":"A worker did not repair a bicycle, and a mechanic repaired a van.",
+        "hypothesis":"A worker repaired a vehicle.",
+        "distractors":[
+            "A worker did not repair a bicycle."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+            "worker",
+            "repair"
+        ],
+        "hypothesis_content_words":[
+            "worker",
+            "repair",
+            "vehicle"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":23,
+        "premise":"A dolphin leapt out of the water, and a whale did not breach.",
+        "hypothesis":"A mammal jumped.",
+        "distractors":[
+            "A whale did not breach."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "mammal",
+            "jump"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":24,
+        "premise":"A puppy did not doze, and a kitten napped.",
+        "hypothesis":"An animal slept.",
+        "distractors":[
+            "A puppy did not doze."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "animal",
+            "sleep"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":25,
+        "premise":"A chef baked a baguette, and a cook did not bake a cake.",
+        "hypothesis":"A cook baked bread.",
+        "distractors":[
+            "A cook did not bake a cake."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+            "cook",
+            "bake"
+        ],
+        "hypothesis_content_words":[
+            "cook",
+            "bake",
+            "bread"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":26,
+        "premise":"A custodian did not unseal a carton, and a nurse opened a box.",
+        "hypothesis":"A person opened a container.",
+        "distractors":[
+            "A custodian did not unseal a carton."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "person",
+            "open",
+            "container"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":27,
+        "premise":"A robin built a nest, and a bird did not assemble a shelter.",
+        "hypothesis":"A bird constructed a structure.",
+        "distractors":[
+            "A bird did not assemble a shelter."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+            "bird"
+        ],
+        "hypothesis_content_words":[
+            "bird",
+            "construct",
+            "structure"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":28,
+        "premise":"A cyclist did not drink any water, and a marathoner sipped some juice.",
+        "hypothesis":"An athlete consumed a beverage.",
+        "distractors":[
+            "A cyclist did not drink any water."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "athlete",
+            "consume",
+            "beverage"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":29,
+        "premise":"A beekeeper collected honey, and a person did not collect any eggs.",
+        "hypothesis":"A person collected food.",
+        "distractors":[
+            "A person did not collect any eggs."
+        ],
+        "distractor_first":false,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+            "person",
+            "collect"
+        ],
+        "hypothesis_content_words":[
+            "person",
+            "collect",
+            "food"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    },
+    {
+        "id":30,
+        "premise":"A florist did not purchase a vase, and a potter bought a bowl.",
+        "hypothesis":"A person acquired a container.",
+        "distractors":[
+            "A florist did not purchase a vase."
+        ],
+        "distractor_first":true,
+        "negation_in_distractor":true,
+        "distractor_overlapping_words":[
+
+        ],
+        "hypothesis_content_words":[
+            "person",
+            "acquire",
+            "container"
+        ],
+        "gold_label":"entailment",
+        "gold_binary":"entailment"
+    }
+]
