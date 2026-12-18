@@ -148,5 +148,80 @@
         "id": 30,
         "premise": "A florist did not purchase a vase, and a potter bought a bowl.",
         "hypothesis": "A person acquired a container."
+    },
+    {
+        "id": 31,
+        "premise": "An older athlete did not lift a light dumbbell this morning, and a teenage weightlifter lifted a heavy barbell yesterday.",
+        "hypothesis": "A young athlete lifted a heavy object yesterday."
+    },
+    {
+        "id": 32,
+        "premise": "An experienced pediatrician examined an ill toddler yesterday, and a doctor did not examine a healthy adult this morning.",
+        "hypothesis": "An experienced doctor examined a sick child yesterday."
+    },
+    {
+        "id": 33,
+        "premise": "A teenage painter painted a colorful portrait outdoors, and an elderly decorator painted a picture on a wall indoors",
+        "hypothesis": "A young artist painted a colorful picture outdoors."
+    },
+    {
+        "id": 34,
+        "premise": "A worker inspected a machine this morning, and a skilled technician fixed a damaged washing machine yesterday.",
+        "hypothesis": "A skilled worker repaired a damaged machine yesterday."
+    },
+    {
+        "id": 35,
+        "premise": "An older musician did not play a difficult duet indoors, and a teenage cellist played a difficult sonata outdoors.",
+        "hypothesis": "A young musician played a difficult piece outdoors."
+    },
+    {
+        "id": 36,
+        "premise": "A small van crossed a narrow wooden bridge yesterday, and a large vehicle crossed a wide bridge today.",
+        "hypothesis": "A small vehicle crossed a narrow bridge yesterday."
+    },
+    {
+        "id": 37,
+        "premise": "A trained chef cooked a spicy curry outdoors for lunch, and a chef did not prepare a spicy sauce indoors.",
+        "hypothesis": "A trained chef prepared a spicy meal outdoors."
+    },
+    {
+        "id": 38,
+        "premise": "A farmer harvested fresh apples this morning, and a local farmer harvested fresh carrots yesterday.",
+        "hypothesis": "A local farmer harvested fresh vegetables yesterday."
+    },
+    {
+        "id": 39,
+        "premise": "An athlete did not complete a difficult training course this morning, and a fast sprinter finished a difficult race yesterday.",
+        "hypothesis": "A fast athlete completed a difficult race yesterday."
+    },
+    {
+        "id": 40,
+        "premise": "A small terrier carried a wooden spoon upstairs, and a large dog carried a wooden stick downstairs.",
+        "hypothesis": "A small dog carried a wooden object upstairs."
+    },
+    {
+        "id": 41,
+        "premise": "A cautious motorist parked a blue van outside, and a careful driver did not park a green truck indoors.",
+        "hypothesis": "A careful driver parked a blue vehicle outside."
+    },
+    {
+        "id": 42,
+        "premise": "A young student did not solve an easy riddle independently, and a teenage pupil quickly solved a difficult equation.",
+        "hypothesis": "A young student solved a difficult problem quickly."
+    },
+    {
+        "id": 43,
+        "premise": "A large freighter carried fresh oranges overnight, and a vessel transported fresh flowers at noon.",
+        "hypothesis": "A large vessel transported fresh food overnight."
+    },
+    {
+        "id": 44,
+        "premise": "A scarlet lorry delivered fresh apples yesterday, and a red truck delivered canned food today.",
+        "hypothesis": "A red truck delivered fresh food yesterday."
+    },
+    {
+        "id": 45,
+        "premise": "An elderly cook did not prepare hot soup indoors, and an octogenarian chef cooked a hot stew outdoors for dinner.",
+        "hypothesis": "An elderly cook prepared a hot meal outdoors."
     }
 ]

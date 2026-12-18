@@ -65,7 +65,7 @@
     },
     {
         "id": 17,
-        "prediction": "entailment"
+        "prediction": "non-entailment"
     },
     {
         "id": 18,
@@ -117,6 +117,66 @@
     },
     {
         "id": 30,
+        "prediction": "entailment"
+    },
+    {
+        "id": 31,
+        "prediction": "entailment"
+    },
+    {
+        "id": 32,
+        "prediction": "entailment"
+    },
+    {
+        "id": 33,
+        "prediction": "entailment"
+    },
+    {
+        "id": 34,
+        "prediction": "entailment"
+    },
+    {
+        "id": 35,
+        "prediction": "entailment"
+    },
+    {
+        "id": 36,
+        "prediction": "entailment"
+    },
+    {
+        "id": 37,
+        "prediction": "entailment"
+    },
+    {
+        "id": 38,
+        "prediction": "entailment"
+    },
+    {
+        "id": 39,
+        "prediction": "entailment"
+    },
+    {
+        "id": 40,
+        "prediction": "entailment"
+    },
+    {
+        "id": 41,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 42,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 43,
+        "prediction": "entailment"
+    },
+    {
+        "id": 44,
+        "prediction": "non-entailment"
+    },
+    {
+        "id": 45,
         "prediction": "entailment"
     }
 ]
