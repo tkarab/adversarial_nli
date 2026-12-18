@@ -1,5 +1,5 @@
 Model,Examples Evaluated,Correct,Non-entailment Predictions,Accuracy (%)
-roberta,30,27,3,90.0
-deberta,30,21,9,70.0
-gpt5nano,30,27,3,90.0
-gpt6luna,30,28,2,93.33
+roberta,45,41,4,91.11
+deberta,45,34,11,75.56
+gpt5nano,45,38,7,84.44
+gpt6luna,45,40,5,88.89
